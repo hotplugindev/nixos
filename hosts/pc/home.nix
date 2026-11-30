@@ -10,6 +10,7 @@
   gb.home.programs.gaming.osu.enable = true;
 
   gb.home.programs.productivity.filmcraft.enable = true;
+  gb.home.programs.productivity.photocraft.enable = true;
 
   gb.home.dev.editors.jetbrains-idea.enable = true;
 
