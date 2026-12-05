@@ -89,19 +89,10 @@ in
           user = "greeter";
           command =
             if noctaliaEnabled then
-              lib.mkForce ''
-                ${lib.getExe cfg.noctalia.package}
-              ''
+              lib.mkForce (lib.getExe cfg.noctalia.package)
             else
-              lib.mkOptionDefault ''
-                ${pkgs.tuigreet}/bin/tuigreet \
-                  --time \
-                  --remember \
-                  --remember-user-session \
-                  --user-menu \
-                  --asterisks \
-                  --cmd "${cfg.sessionCommand}"
-              '';
+              lib.mkOptionDefault
+                "${pkgs.tuigreet}/bin/tuigreet --time --remember --remember-user-session --user-menu --asterisks --cmd \"${cfg.sessionCommand}\"";
         };
       };
     };
