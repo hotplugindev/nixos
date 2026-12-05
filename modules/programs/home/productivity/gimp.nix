@@ -15,7 +15,7 @@ in
 
   config = lib.mkIf gimp.enable {
     home.packages = [
-      pkgs.gimp2
+      pkgs.gimp
     ];
   };
 }

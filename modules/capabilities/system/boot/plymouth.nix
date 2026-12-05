@@ -21,7 +21,6 @@ in
       };
 
       consoleLogLevel = lib.mkDefault 0;
-      initrd.verbose = lib.mkDefault false;
       kernelParams = [
         "quiet"
         "splash"
