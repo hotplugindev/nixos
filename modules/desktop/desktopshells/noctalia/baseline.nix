@@ -1,32 +1,41 @@
 {
   accessibility = {
+    font_scale = 1.0;
     high_contrast = false;
     ui_scale = 1.0;
   };
   audio = {
+    colorize_icons = false;
+    enable_notification_sounds = true;
     enable_overdrive = false;
+    enable_power_sounds = true;
+    enable_screenshot_sounds = true;
     enable_sounds = false;
-    notification_sound = "";
+    enable_volume_sounds = true;
+    sound_theme = "freedesktop";
     sound_volume = 0.5;
-    volume_change_sound = "";
+    spectrum_frame_rate = 60;
   };
   backdrop = {
     blur_intensity = 0.5;
     enabled = false;
-    tint_intensity = 0.3;
+    tint_intensity = 0.30000001192092896;
   };
   bar = {
     default = {
       auto_hide = false;
+      auto_hide_delay_ms = 0;
+      auto_hide_reserve_space = false;
       background_opacity = 1.0;
-      border = "outline";
+      border = "outline_variant";
       border_width = 0.0;
       capsule = false;
-      capsule_fill = "surface_variant";
+      capsule_border_width = 1.0;
+      capsule_fill = "surface_container";
       capsule_group = [ ];
       capsule_opacity = 1.0;
       capsule_padding = 6.0;
-      capsule_thickness = 0.76;
+      capsule_thickness = 0.7599999904632568;
       center = [
         "cpu"
         "spacer"
@@ -37,7 +46,9 @@
       compositor_blur = false;
       concave_edge_corners = true;
       contact_shadow = false;
-      dead_zone = { };
+      dead_zone = {
+        click_through = false;
+      };
       enabled = true;
       end = [
         "tray"
@@ -67,6 +78,7 @@
       scale = 1.0;
       shadow = false;
       show_on_workspace_switch = true;
+      show_tooltip = true;
       smart_auto_hide = false;
       start = [
         "launcher"
@@ -82,24 +94,45 @@
   battery = {
     warning_threshold = 10;
   };
+  bluetooth = {
+    connect_when_enabled = false;
+    connection_notifications = false;
+  };
   brightness = {
     enable_ddcutil = false;
+    enable_scheduled_brightness = false;
     ignore_mmids = [ ];
     minimum_brightness = 0.0;
+    scheduled_day_brightness = 1.0;
+    scheduled_night_brightness = 0.5;
     sync_all_monitors = false;
   };
   calendar = {
+    dedupe_events = false;
+    dedupe_ignore_patterns = [ ];
     enabled = false;
     event_date_format = "%A %e %B";
     event_time_format = "%H:%M";
     refresh_minutes = 15;
+    reminders = {
+      all_day_digest_time = "09:00";
+      default_lead_minutes = 10;
+      enabled = true;
+      use_event_reminders = true;
+    };
   };
   control_center = {
     calendar = {
+      hide_past_events = false;
+      past_events_threshold_minutes = 30;
       show_events_card = true;
+      show_events_location = false;
       show_week_numbers = false;
     };
     hidden_tabs = [ ];
+    media = {
+      show_visualizer = true;
+    };
     shortcuts = [
       {
         type = "wifi";
@@ -120,6 +153,7 @@
         type = "power_profile";
       }
     ];
+    show_avatar_border = true;
     show_session_button = true;
     show_shortcut_labels = true;
     sidebar = "compact";
@@ -140,15 +174,20 @@
     active_opacity = 1.0;
     active_scale = 1.0;
     auto_hide = false;
-    background_opacity = 0.88;
-    border = "outline";
+    auto_hide_reveal_delay_ms = 250;
+    background_opacity = 0.8799999952316284;
+    border = "outline_variant";
     border_width = 0.0;
+    colorize_icons = false;
+    compositor_blur = true;
     concave_edge_corners = true;
     cross_axis_padding = 8;
     enabled = false;
+    icon_saturation = 1.0;
+    icon_shadow = false;
     icon_size = 48;
-    inactive_opacity = 0.85;
-    inactive_scale = 0.85;
+    inactive_opacity = 0.8500000238418579;
+    inactive_scale = 0.8500000238418579;
     item_spacing = 6;
     launcher_custom_image = "";
     launcher_custom_image_colorize = false;
@@ -156,11 +195,10 @@
     launcher_position = "none";
     layer = "top";
     magnification = true;
-    magnification_scale = 1.45;
+    magnification_scale = 1.4500000476837158;
     main_axis_padding = 16;
     margin_edge = 0;
     margin_ends = 0;
-    monitors = [ ];
     pinned = [ ];
     position = "bottom";
     radius = 16;
@@ -182,7 +220,9 @@
     battery_plugged = [ ];
     bluetooth_disabled = [ ];
     bluetooth_enabled = [ ];
-    colors_changed = [ ];
+    colors_changed = [
+      "/nix/store/ldvvw37j9s9ml6mhc3165h6bgf4g46ss-noctalia-mango-sync/bin/noctalia-mango-sync"
+    ];
     logging_out = [ ];
     power_profile_changed = [ ];
     rebooting = [ ];
@@ -190,8 +230,12 @@
     session_unlocked = [ ];
     shutting_down = [ ];
     started = [ ];
-    theme_mode_changed = [ ];
-    wallpaper_changed = [ ];
+    theme_mode_changed = [
+      "/nix/store/ldvvw37j9s9ml6mhc3165h6bgf4g46ss-noctalia-mango-sync/bin/noctalia-mango-sync"
+    ];
+    wallpaper_changed = [
+      "/nix/store/ldvvw37j9s9ml6mhc3165h6bgf4g46ss-noctalia-mango-sync/bin/noctalia-mango-sync"
+    ];
     wifi_disabled = [ ];
     wifi_enabled = [ ];
   };
@@ -253,6 +297,12 @@
     cancel = [
       "Escape"
     ];
+    category_next = [
+      "Ctrl+Tab"
+    ];
+    category_previous = [
+      "Ctrl+Shift+ISO_Left_Tab"
+    ];
     copy = [
       "Ctrl+c"
     ];
@@ -271,6 +321,9 @@
     save = [
       "Ctrl+s"
     ];
+    select_all = [
+      "Ctrl+a"
+    ];
     tab_next = [
       "Tab"
     ];
@@ -287,7 +340,7 @@
     ];
   };
   location = {
-    address = "";
+    address = "Darmstadt, Germany";
     auto_locate = false;
     custom_schedule = false;
     sunrise = "";
@@ -295,15 +348,21 @@
   };
   lockscreen = {
     allow_empty_password = false;
-    blur_intensity = 0.4;
+    blur_intensity = 0.4000000059604645;
     blurred_desktop = true;
+    dnd = false;
+    edge_smoothness = 0.30000001192092896;
     enabled = true;
     fingerprint = true;
+    grace_period_seconds = 0;
     lock_before_suspend = true;
     monitors = [ ];
     tint_color = "#000000";
-    tint_intensity = 0.35;
-    transition = [ "fade" ];
+    tint_intensity = 0.3499999940395355;
+    transition = [
+      "fade"
+    ];
+    transition_duration = 1500.0;
     wallpaper = "";
   };
   lockscreen_widgets = {
@@ -326,7 +385,7 @@
         placement_width = 1920.0;
         rotation = 0.0;
         settings = {
-          background_color = "surface_variant";
+          background_color = "surface_container";
           background_opacity = 0.88;
           background_radius = 12.0;
           center_password_text = false;
@@ -354,7 +413,7 @@
         placement_width = 1920.0;
         rotation = 0.0;
         settings = {
-          background_color = "surface_variant";
+          background_color = "surface_container";
           background_opacity = 0.88;
           background_radius = 12.0;
           center_password_text = false;
@@ -386,34 +445,47 @@
   notification = {
     background_opacity = 1.0;
     border = false;
-    border_width = 0;
+    border_color = "outline_variant";
+    border_width = 0.0;
     collapse_on_dismiss = true;
+    colorize_icons = false;
     enable_daemon = true;
+    follow_focused_output = false;
+    group_by_app = true;
     history_retention_hours = 0;
+    keep_dismissed_in_history = true;
     layer = "top";
     max_visible = 0;
     monitors = [ ];
+    newest_on_edge = false;
     offset_x = 20;
     offset_y = 8;
     position = "top_right";
     scale = 1.0;
     show_actions = true;
     show_app_name = true;
+    show_progress_bar = true;
+    width = 360;
   };
   osd = {
     background_opacity = 1.0;
     border = false;
-    border_width = 0;
+    border_color = "outline_variant";
+    border_width = 0.0;
     enabled = true;
+    follow_focused_output = false;
+    hide_delay_ms = 1400;
     kinds = {
       bluetooth = true;
       brightness = true;
       caffeine = true;
+      custom = true;
       dnd = true;
       keyboard_backlight = true;
       keyboard_layout = true;
       lock_keys = true;
       media = true;
+      media_volume = true;
       nightlight = true;
       power_profile = true;
       privacy = true;
@@ -452,12 +524,12 @@
   shell = {
     animation = {
       enabled = true;
-      speed = 1.2;
+      speed = 1.2000000476837158;
     };
-    app_icon_colorize = false;
     avatar_path = "";
     button_borders = false;
     card_borders = false;
+    circular_avatar = true;
     clipboard_auto_paste = "auto";
     clipboard_confirm_clear_history = true;
     clipboard_enabled = true;
@@ -481,27 +553,42 @@
       auto_paste = "auto";
       categories = true;
       category_icons_only = true;
+      colorize_icons = false;
       compact = true;
       default_view = "all";
       dmenu = { };
       fetch_exchange_rates = true;
+      ignore_mouse = false;
+      layout = "full";
+      panels = {
+        ignored = [
+          "polkit"
+          "setup-wizard"
+          "test"
+          "launcher"
+        ];
+      };
       pinned = [ ];
       provider_prefix = "/";
       search_position = "top";
       show_app_actions = false;
       show_app_origin_indicator = false;
       show_icons = true;
+      show_navigation_labels = true;
       show_session_button = true;
       show_settings_button = true;
       sort_by_usage = true;
+      track_usage = true;
       width = 640;
     };
     mpris = {
       blacklist = [ ];
     };
+    niri_overview_close_on_launch_enabled = false;
     niri_overview_type_to_launch_enabled = false;
     offline_mode = false;
     panel = {
+      border_color = "outline_variant";
       border_width = 0.0;
       borders = false;
       clipboard_placement = "floating";
@@ -526,9 +613,11 @@
       transparency_mode = "solid";
       wallpaper_placement = "attached";
       wallpaper_position = "auto";
+      wallpaper_show_names = true;
     };
     password_style = "default";
     polkit_agent = true;
+    polkit_colorize_icons = false;
     popup_borders = false;
     popup_shadows = false;
     privacy = {
@@ -536,22 +625,37 @@
       mic_filter_regex = "";
       screen_filter_regex = "";
     };
+    readline_shortcuts = false;
     screen_corners = {
       enabled = false;
       size = 32;
     };
+    screen_time_colorize_icons = false;
     screen_time_enabled = false;
     screenshot = {
+      annotate = false;
+      append_mode_suffix = true;
+      close_on_copy = true;
+      close_on_save = true;
       confirm_region = false;
+      copy_on_close = false;
       copy_to_clipboard = true;
       directory = "";
       filename_pattern = "";
+      format = "png";
       freeze_screen = true;
       pipe_command = "";
       pipe_to_command = false;
+      quality = 90;
+      region_border_width = 2.0;
+      region_dim_opacity = 0.6499999761581421;
+      region_modifier = "none";
       remember_last_region = false;
       save_to_file = true;
       show_cursor = false;
+      show_region_dimensions = true;
+      show_region_hint = true;
+      skip_annotate_on_copy_save = false;
     };
     session = {
       actions = [
@@ -562,6 +666,7 @@
           enabled = true;
           glyph = "";
           label = "";
+          lockscreen_shortcut = "";
           shortcut = "1";
           variant = "default";
         }
@@ -572,6 +677,7 @@
           enabled = true;
           glyph = "";
           label = "";
+          lockscreen_shortcut = "";
           shortcut = "2";
           variant = "default";
         }
@@ -582,6 +688,7 @@
           enabled = true;
           glyph = "";
           label = "";
+          lockscreen_shortcut = "";
           shortcut = "3";
           variant = "default";
         }
@@ -592,6 +699,7 @@
           enabled = true;
           glyph = "";
           label = "";
+          lockscreen_shortcut = "";
           shortcut = "4";
           variant = "default";
         }
@@ -602,6 +710,7 @@
           enabled = true;
           glyph = "";
           label = "";
+          lockscreen_shortcut = "";
           shortcut = "5";
           variant = "destructive";
         }
@@ -611,18 +720,24 @@
       power = { };
       show_shortcuts = true;
     };
+    settings_expand_all_groups = false;
     settings_show_advanced = true;
     settings_window_translucent = false;
     setup_wizard_enabled = true;
     shadow = {
-      alpha = 0.4;
+      alpha = 0.4000000059604645;
       direction = "down";
     };
     shared_gl_context = true;
+    show_close_buttons = true;
     show_location = true;
     telemetry_enabled = false;
     time_format = "{:%H:%M:%S}";
+    umbriel_audio_provider_enabled = false;
+    umbriel_overview_close_on_launch_enabled = false;
+    umbriel_overview_type_to_launch_enabled = false;
     window_switcher = {
+      colorize_icons = false;
       current_workspace_only = false;
       mru = false;
       show_all_outputs = false;
@@ -683,12 +798,14 @@
     pure_black_dark = false;
     shell_mode = "follow";
     source = "builtin";
+    sync_color_scheme = true;
     templates = {
       builtin_ids = [ ];
       community_ids = [ ];
       enable_builtin_templates = true;
       enable_community_templates = true;
     };
+    terminal_colors = "palette";
     wallpaper_scheme = "m3-content";
   };
   wallpaper = {
@@ -696,16 +813,18 @@
       enabled = false;
       interval_seconds = 1800;
       order = "random";
+      pause_on_fullscreen = false;
       recursive = true;
     };
-    directory = "";
+    directory = "/nix/store/zwysnm45mg1zhrhvpkmhj1j402pmzh92-source/modules/desktop/assets";
     directory_dark = "";
     directory_light = "";
-    edge_smoothness = 0.3;
+    edge_smoothness = 0.30000001192092896;
     enabled = true;
     fill_color = "";
     fill_mode = "crop";
     per_monitor_directories = false;
+    sync_transitions = true;
     transition = [
       "fade"
       "wipe"
@@ -725,6 +844,7 @@
   };
   widget = {
     active_window = {
+      colorize_icons = false;
       icon_size = 14.0;
       max_length = 260.0;
       min_length = 80.0;
@@ -735,11 +855,13 @@
       display_mode = "glyph";
       label_content = "percent";
       show_label = true;
+      type = "battery";
     };
     clock = {
+      anchor = true;
       format = "{:%H:%M}";
       interactive = true;
-      anchor = true;
+      type = "clock";
     };
     cpu = {
       stat = "cpu_usage";
@@ -775,6 +897,7 @@
     network = {
       show_label = false;
       show_vpn_label = false;
+      type = "network";
     };
     network_rx = {
       network_speed_compact = true;
@@ -805,16 +928,26 @@
       interactive = false;
       type = "spacer";
     };
+    taskbar = {
+      colorize_icons = false;
+      type = "taskbar";
+    };
     temp = {
       stat = "cpu_temp";
       type = "sysmon";
     };
+    tray = {
+      colorize_icons = false;
+      type = "tray";
+    };
     workspaces = {
+      colorize_icons = false;
       empty_color = "#1e293b";
       focused_color = "#ebdbb2";
       hide_when_empty = true;
       occupied_color = "#334155";
       style = "regular";
+      type = "workspaces";
       urgent_color = "#ef4444";
     };
   };

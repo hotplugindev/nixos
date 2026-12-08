@@ -85,7 +85,6 @@ in
       main_axis_padding = mkOption { type = types.nullOr (types.number); default = null; description = "Noctalia config key `dock.main_axis_padding`."; };
       margin_edge = mkOption { type = types.nullOr (types.number); default = null; description = "Noctalia config key `dock.margin_edge`."; };
       margin_ends = mkOption { type = types.nullOr (types.number); default = null; description = "Noctalia config key `dock.margin_ends`."; };
-      monitors = mkOption { type = types.nullOr (types.listOf types.anything); default = null; description = "Noctalia config key `dock.monitors`."; };
       pinned = mkOption { type = types.nullOr (types.listOf types.anything); default = null; description = "Noctalia config key `dock.pinned`."; };
       position = mkOption { type = types.nullOr (types.enum [ "top" "bottom" "left" "right" ]); default = null; description = "Noctalia config key `dock.position`. One of: top | bottom | left | right."; };
       radius = mkOption { type = types.nullOr (types.number); default = null; description = "Noctalia config key `dock.radius`."; };
