@@ -29,6 +29,7 @@ in
     networking.networkmanager = listOption "Request NetworkManager";
     networking.openssh = listOption "Request OpenSSH";
     networking.kdeconnect = listOption "Request KDE Connect";
+    networking.remoteaccess = listOption "Request Tailscale remote access";
     security.polkit = listOption "Request Polkit";
     storage.gvfs = listOption "Request GVFS";
     storage.zram = listOption "Request zram swap";

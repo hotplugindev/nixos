@@ -19,6 +19,7 @@
 
   gb.requires.system.boot.lanzaboote = [ "hosts.pc" ];
   gb.requires.system.networking.openssh = [ "hosts.pc" ];
+  gb.requires.system.networking.remoteaccess = [ "hosts.pc" ];
   gb.requires.system.graphics.amd = [ "hosts.pc" ];
 
   users.users.${config.gb.user.username}.extraGroups = [ "uinput" ];
