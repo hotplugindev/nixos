@@ -14,6 +14,11 @@
 
   gb.system.scripts.turbo-toggle.enable = true;
 
+  users.users.${config.gb.user.username}.extraGroups = [ "uinput" ];
+
+  # Enables MTP mounting support in file managers
+  services.gvfs.enable = true;
+
   gb.capabilities.system.desktop.greetd = {
     greeter = "noctalia";
     noctalia.settings = {
